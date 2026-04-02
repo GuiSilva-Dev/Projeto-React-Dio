@@ -1,0 +1,13 @@
+ .photo {
+     height: 100px;
+     width: 100px;
+ }
+
+ .Card-itens {
+     display: flex;
+     border: 1px solid #f8f8f8;
+ }
+
+ .Card-itens>div>img {
+     margin-right: 20px;
+ }
